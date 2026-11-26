@@ -124,18 +124,41 @@ function App() {
     </div>
 
     <div className="project-card">
-      <h3>To-Do Application</h3>
+      <h3>React To-Do Task Manager</h3>
+
       <p>
-        A task management application with features
-        to create, edit, categorize and manage tasks
-        with due dates and reminders.
+        A modern and responsive task management application
+        built with React.js. Users can add, edit, delete,
+        search and filter tasks, track progress and switch
+        between dark and light mode.
       </p>
+
       <div className="tags">
-        <span>Flutter</span>
-        <span>Kotlin</span>
-        <span>Firebase</span>
+        <span>React.js</span>
+        <span>JavaScript</span>
+        <span>CSS</span>
+        <span>LocalStorage</span>
+      </div>
+
+      <div className="project-links">
+        <a
+          href="https://react-to-do-task-manager.netlify.app/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Live Demo
+        </a>
+
+        <a
+          href="https://github.com/sammar-masih/react-to-do-task-manager"
+          target="_blank"
+          rel="noreferrer"
+        >
+          GitHub
+        </a>
       </div>
     </div>
+
 
     <div className="project-card">
       <h3>Weather Application</h3>
