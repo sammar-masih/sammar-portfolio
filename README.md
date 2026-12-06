@@ -1,16 +1,46 @@
-# React + Vite
+# Sammar Masih – React Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio website!
 
-Currently, two official plugins are available:
+I'm Sammar Masih, a Computer Science graduate interested in web and mobile application development.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About Me
+I am a developer passionate about creating responsive, user-friendly applications and continuously improving my technical skills.
 
-## React Compiler
+## Technologies Used
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Portfolio Sections
+- About Me
+- Skills
+- Projects
+- Experience
+- Education
+- Contact
 
-## Expanding the ESLint configuration
+## Contact
+- Email: sammarmasih7@gmail.com
+- GitHub: https://github.com/sammar-masih
+- LinkedIn: https://www.linkedin.com/in/samsohotra/
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Locally
+
+1. Clone this repository:
+   `git clone https://github.com/sammar-masih/sammar-portfolio.git`
+
+2. Open the project folder:
+   `cd sammar-portfolio`
+
+3. Install dependencies:
+   `npm install`
+
+4. Start the development server:
+   `npm run dev`
+
+---
+
+Thank you for visiting my portfolio!
